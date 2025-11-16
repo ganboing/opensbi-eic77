@@ -467,7 +467,6 @@ static void __noreturn init_warm_startup(struct sbi_scratch *scratch,
 	rc = sbi_sse_init(scratch, false);
 	if (rc)
 		sbi_hart_hang();
-
 	/*
 	 * Configure hart isolation at last because if SMEPMP is,
 	 * detected, M-mode access to the S/U space will be rescinded.
