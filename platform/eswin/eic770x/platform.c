@@ -204,7 +204,7 @@ static int eic770x_cold_reset(void)
 
 static int eic770x_core_reset(void)
 {
-	sbi_printf("%s\n", __func__);
+	//sbi_printf("%s\n", __func__);
 	writel(EIC770X_SYS_RESET_VALUE, (volatile void *)EIC770X_SYS_RESET_ADDR);
 	return 0;
 }
